@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compass Words — trace words the wind points to</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="brand"><span class="wind">↗</span> COMPASS WORDS</div>
+    <div class="hud">
+      <div class="stat"><div class="label">TIME</div><div class="value time" id="time">90</div></div>
+      <div class="stat"><div class="label">SCORE</div><div class="value" id="score">0</div></div>
+      <div class="stat"><div class="label">WORDS</div><div class="value" id="count">0</div></div>
+    </div>
+  </header>
+  <div id="timebar"><span id="timebar-fill"></span></div>
+  <main>
+    <section id="left">
+      <div id="compass">
+        <div id="compass-dial"></div>
+        <div id="compass-text">
+          <p id="compass-word">Next word runs NORTH</p>
+          <p id="compass-label">NORTH</p>
+          <p id="compass-sub">Trace a straight line of 3–6 letters that way.<br>Every word spins the compass to a new wind.</p>
+        </div>
+      </div>
+      <div id="board" role="grid" aria-label="Letter board, 6 by 6"></div>
+      <p id="message" class="message info" role="status" aria-live="polite"></p>
+    </section>
+    <aside id="side">
+      <h2>HOW TO PLAY</h2>
+      <ol class="rules">
+        <li><b>Watch the compass.</b> It points the way the next word must run — one of the 8 winds.</li>
+        <li><b>Trace a straight line</b> of 3–6 letters in that direction. Drag with the mouse, or use the arrow keys and Enter.</li>
+        <li><b>Real words score.</b> Rare letters pay more: J and X are worth 8, Q and Z are worth 10.</li>
+        <li><b>Beat the clock.</b> 90 seconds, as many words as you can. Every word spins the compass to a new wind.</li>
+      </ol>
+      <h2>WORDS FOUND</h2>
+      <ol id="found"></ol>
+      <p class="keys"><b>Mouse:</b> drag along the line, or click the first tile then the last tile.<br>
+      <b>Keyboard:</b> arrows move the cursor, Enter starts &amp; submits, Backspace shortens, Esc cancels.</p>
+    </aside>
+  </main>
+</div>
+<div id="overlay" class="overlay"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
